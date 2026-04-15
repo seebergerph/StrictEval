@@ -1,2 +1,3 @@
-# StrictEval
-Evaluation Pitfalls and Challenges in Multimedia Event Extraction [ACL'26]
+# Evaluation Pitfalls and Challenges in Multimedia Event Extraction
+
+Coming soon
