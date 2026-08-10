@@ -1,3 +1,17 @@
+# Project
+data/resources/**
+data/processed/**
+experiments/**
+*.pt
+*.pth
+.DS_Store
+__pycache__/
+*.pyc
+
+!data/resources/**/.gitkeep
+!data/processed/**/.gitkeep
+!data/preprocessing/m2e2/metadata/*.json
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

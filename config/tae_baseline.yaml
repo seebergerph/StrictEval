@@ -1,0 +1,31 @@
+run: baseline
+seed: 42
+device: cuda
+task: TAE
+
+epochs: 20
+train_batch_size: 16
+test_batch_size: 16
+workers: 8
+
+optimizer:
+  base_learning_rate: 0.0001
+  base_weight_decay: 0.0001
+  encoder_learning_rate: 0.00001
+  encoder_weight_decay: 0.00001
+
+model:
+  text_backbone: bert-base-uncased
+
+datasets:
+  tae_train_data:
+    file_path: data/processed/m2e2/ace.train.json
+    ontology_path: data/processed/m2e2/ontology.json
+
+  tae_valid_data:
+    file_path: data/processed/m2e2/ace.dev.json
+    ontology_path: data/processed/m2e2/ontology.json
+
+  tae_test_data:
+    file_path: data/processed/m2e2/m2e2.text.json
+    ontology_path: data/processed/m2e2/ontology.json

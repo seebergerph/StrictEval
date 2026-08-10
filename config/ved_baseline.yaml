@@ -1,0 +1,36 @@
+run: baseline
+seed: 42
+device: cuda
+task: VED
+
+epochs: 10
+train_batch_size: 64
+test_batch_size: 16
+workers: 8
+
+optimizer:
+  base_learning_rate: 0.0001
+  base_weight_decay: 0.0001
+  encoder_learning_rate: 0.00001
+  encoder_weight_decay: 0.00001
+
+model:
+  image_size: 224
+  patch_size: 16
+  vision_backbone: openai/clip-vit-base-patch16
+
+datasets:
+  ved_train_data:
+    file_path: data/processed/m2e2/swig.train.json
+    ontology_path: data/processed/m2e2/ontology.json
+    image_dir: data/resources/swig/images
+
+  ved_valid_data:
+    file_path: data/processed/m2e2/swig.dev.json
+    ontology_path: data/processed/m2e2/ontology.json
+    image_dir: data/resources/swig/images
+
+  ved_test_data:
+    file_path: data/processed/m2e2/m2e2.image.yolov8x-0.8.json
+    ontology_path: data/processed/m2e2/ontology.json
+    image_dir: data/resources/m2e2/image/image

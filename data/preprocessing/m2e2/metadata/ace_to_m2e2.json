@@ -1,0 +1,55 @@
+{
+  "events": {
+    "Conflict:Demonstrate": "Conflict:Demonstrate",
+    "Conflict:Attack": "Conflict:Attack",
+    "Contact:Phone-Write": "Contact:Phone-Write",
+    "Transaction:Transfer-Money": "Transaction:Transfer-Money",
+    "Contact:Meet": "Contact:Meet",
+    "Movement:Transport": "Movement:Transport",
+    "Life:Die": "Life:Die",
+    "Justice:Arrest-Jail": "Justice:Arrest-Jail"
+  },
+  "roles": {
+    "Conflict:Demonstrate": {
+      "Entity": "Entity",
+      "Place": "Place"
+    },
+    "Justice:Arrest-Jail": {
+      "Agent": "Agent",
+      "Person": "Person",
+      "Place": "Place"
+    },
+    "Movement:Transport": {
+      "Agent": "Agent",
+      "Origin": "Origin",
+      "Destination": "Destination",
+      "Artifact": "Artifact",
+      "Vehicle": "Vehicle"
+    },
+    "Contact:Meet": {
+      "Entity": "Entity",
+      "Place": "Place"
+    },
+    "Life:Die": {
+      "Victim": "Victim",
+      "Instrument": "Instrument",
+      "Agent": "Agent",
+      "Place": "Place"
+    },
+    "Conflict:Attack": {
+      "Attacker": "Attacker",
+      "Instrument": "Instrument",
+      "Place": "Place",
+      "Target": "Target"
+    },
+    "Contact:Phone-Write": {
+      "Entity": "Entity",
+      "Place": "Place"
+    },
+    "Transaction:Transfer-Money": {
+      "Giver": "Giver",
+      "Recipient": "Recipient",
+      "Money": "Money"
+    }
+  }
+}
